@@ -1,0 +1,13 @@
+node_modules/
+# Session state — never commit credentials or run state
+*.cookies.json
+infinall-cookies.json
+.cookies.json
+agents.json
+rounds.json
+rounds.json.bak-*
+watchdog-state.json
+watchdog.log
+live/
+inbox/
+*.jsonl

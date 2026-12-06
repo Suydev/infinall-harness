@@ -1,0 +1,13 @@
+{
+  "name": "infinall-harness",
+  "version": "1.0.0",
+  "description": "Agent-native CLI + supervised harness for Infinall (Fable chat): read and drive conversations as structured JSON, run jailed coding agents with gates, and auto-resume stalled rounds.",
+  "type": "module",
+  "bin": {
+    "infinall": "./infinall.mjs"
+  },
+  "dependencies": {
+    "undici": "^7.0.0"
+  },
+  "license": "MIT"
+}
